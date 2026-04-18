@@ -1,0 +1,94 @@
+# Dependencies
+node_modules
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist
+dist-ssr
+*.local
+build
+out
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables (CRITICAL - NEVER COMMIT)
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase & Credentials
+.firebase/
+.firebaserc
+serviceAccountKey.json
+firebase-key.json
+
+# Python & AI Service
+venv/
+env/
+ENV/
+.Python
+*.egg-info
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.pyo
+*.egg
+
+# IDE & Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.sln.docstates
+*.swp
+*.swo
+*~
+.env.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Production builds
+.next
+out
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+.Thumbs.db
+
+# IDE
+.vscode/
+*.code-workspace
+.history/
+
+# Temporary files
+*.tmp
+.cache
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

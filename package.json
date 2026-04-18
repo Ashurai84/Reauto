@@ -1,0 +1,25 @@
+{
+  "name": "reauto-ai-monorepo",
+  "description": "ReAuto AI - Intelligent Vehicle Evaluation Platform (Monorepo)",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "frontend",
+    "admin",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "format": "prettier --write \"**/*.{js,jsx,css}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,css}\""
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "prettier": "^3.2.5"
+  },
+  "dependencies": {
+    "firebase": "^12.12.0"
+  }
+}
